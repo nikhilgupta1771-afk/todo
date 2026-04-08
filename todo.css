@@ -1,0 +1,58 @@
+body{
+  font-family: Arial;
+  background: linear-gradient(270deg,#667eea,#764ba2,#6dd5ed);
+background-size:600% 600%;
+animation: gradientBG cubic-bezier(0.5, 0.055, 0.675, 0.19) ease infinite;
+height: 100vh;
+margin: 0;
+}
+@keyframes gradientBG {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+#main-heading {
+  text-align: center;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 10px;
+  row-gap: 10px;
+  margin-top: 10px;
+  text-align: center; 
+}
+#todo-input, #todo-date {
+  font-size: 15px;;
+  padding: 10px 5px;
+}
+.btn-delete {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 15px;
+  cursor: pointer;
+}
+
+.btn-todo {
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 15px;
+  cursor: pointer;
+}
+.btn-delete:hover {
+  background-color: rgb(224, 23, 23);
+}
+.btn-todo:hover {
+  background-color: darkgreen;
+}
+
+#main {
+  align-items: center;
+  justify-items: center;
+}
