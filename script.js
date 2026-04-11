@@ -11,7 +11,7 @@ function addTodo() {
   let todoItem = inputElement.value;
   let todoDate = dateElement.value;
   if(inputElement.value === '' || dateElement.value === ''){
-    alert('Please enter both TODO and Date');
+    alert('Please enter both TODO(means what work to do at what date) and Date');
     return;
   }
     todoList.push({item: todoItem, dueDate: todoDate});
